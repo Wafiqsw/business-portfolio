@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff8f5" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Wafiq bina website (dari RM1,000) dan ajar kelas 1-on-1 mesra beginner: Dev to Production, Jimat Token &amp; edit video guna Claude. Online, terus WhatsApp." data-i18n-attr="content:meta.desc" />
+  <title>Wafiq | Website &amp; Kelas Coding</title>
+
+  <!-- Tab icon: simple red "w." mark (img/favicon/icon.svg); the photo icon stays in the header only -->
+  <link rel="icon" href="favicon.ico?v=3" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="img/favicon/icon.svg?v=3" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon/icon-32.png?v=3" />
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon/icon-64.png?v=3" />
+  <link rel="icon" type="image/png" sizes="192x192" href="img/favicon/icon-192.png?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png?v=3" />
+
+  <!-- SEO: social share preview -->
+  <meta name="author" content="Wafiq" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="wafiq." />
+  <meta property="og:locale" content="ms_MY" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Wafiq | Website &amp; Kelas Coding" />
+  <meta property="og:description" content="Wafiq bina website (dari RM1,000) dan ajar kelas 1-on-1 mesra beginner: Dev to Production, Jimat Token &amp; edit video guna Claude. Online, terus WhatsApp." />
+  <meta property="og:image" content="img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="wafiq. — Website &amp; Kelas Coding" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wafiq | Website &amp; Kelas Coding" />
+  <meta name="twitter:description" content="Wafiq bina website (dari RM1,000) dan ajar kelas 1-on-1 mesra beginner: Dev to Production, Jimat Token &amp; edit video guna Claude. Online, terus WhatsApp." />
+  <meta name="twitter:image" content="img/og.jpg" />
+  <!-- SEO TODO once the domain is live: uncomment and fill in the domain
+  <link rel="canonical" href="https://YOUR-DOMAIN/" />
+  <meta property="og:url" content="https://YOUR-DOMAIN/" />
+  then change og:image / twitter:image to https://YOUR-DOMAIN/img/og.jpg -->
+
+  <!-- SEO: structured data (who, what, prices, FAQ) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#wafiq",
+      "name": "Wafiq",
+      "jobTitle": "Web developer & coding instructor",
+      "image": "img/me/wafiq.webp",
+      "sameAs": [
+        "https://www.youtube.com/@wafiqnpm",
+        "https://www.tiktok.com/@wafiq.npm",
+        "https://www.instagram.com/wafiq.npm",
+        "https://www.threads.com/@wafiq.npm",
+        "https://www.facebook.com/share/1C99WhMwiR/"
+      ],
+      "knowsAbout": [
+        "Web development",
+        "Deployment",
+        "Docker",
+        "Nginx",
+        "React",
+        "FastAPI",
+        "PostgreSQL",
+        "Claude Code",
+        "Video editing"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "name": "wafiq.",
+      "description": "Wafiq bina website (dari RM1,000) dan ajar kelas 1-on-1 mesra beginner: Dev to Production, Jimat Token & edit video guna Claude. Online, terus WhatsApp.",
+      "provider": {
+        "@id": "#wafiq"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Malaysia"
+      },
+      "availableLanguage": [
+        "ms",
+        "en"
+      ],
+      "priceRange": "RM120 – RM1,000",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servis & kelas",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Kelas Dev to Production",
+            "price": "120",
+            "priceCurrency": "MYR",
+            "description": "1-on-1 · 1 sesi · 4 jam · deploy live dalam VPS",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Kelas Jimat Token",
+            "price": "300",
+            "priceCurrency": "MYR",
+            "description": "Bina software dengan AI tanpa bazir token",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Kelas Edit Video guna Claude",
+            "price": "600",
+            "priceCurrency": "MYR",
+            "description": "Edit video dalam server — ada fon je pun boleh",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Buat Website",
+            "price": "1000",
+            "priceCurrency": "MYR",
+            "description": "Landing page satu muka surat, mesra mobile",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Student Assignment Helper",
+            "price": "300",
+            "priceCurrency": "MYR",
+            "description": "Bantuan projek web untuk student",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Guidance 3 bulan lepas kelas",
+            "price": "149",
+            "priceCurrency": "MYR",
+            "description": "Chat WhatsApp + quick video call setiap 2 minggu",
+            "availability": "https://schema.org/InStock"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Saya beginner habis. Boleh join kelas ke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boleh — semua kelas memang untuk beginner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kelas online atau bersemuka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kebanyakannya online (Meet/Zoom). Kelas bersemuka boleh, tapi ada caj tambahan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Perlu Claude berbayar ke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kelas Video perlu Claude Pro. Kelas Jimat Token boleh guna AI free tier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa yang saya dapat dengan guidance 3 bulan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chat WhatsApp bila stuck, dan quick video call setiap 2 minggu — selama 3 bulan lepas kelas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bila boleh buat video call guidance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ikut availability. Bagitau sehari awal, kita set masa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boleh ke saya update website sendiri lepas siap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boleh. Saya tunjuk cara edit, dan support bulan pertama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macam mana affiliate dapat upah?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bila customer yang korang rujuk bayar, upah masuk akaun korang. Kadar ikut servis."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/mono-particles.js" defer></script>
+
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <!-- Page backdrop: mountain line art (img/bg/mountains.webp used as a mask) in the theme colour, fixed behind everything -->
+  <div class="bg-hills" aria-hidden="true"></div>
+  <a class="skip" href="#main" data-i18n="skip">Langkau ke kandungan</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner container">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand__mark" aria-hidden="true"><img src="img/me/avatar-128.png" width="128" height="128" alt="" decoding="async" /></span>
+        <span class="brand__name">wafiq<span class="pop">.</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#services" data-i18n="nav.services">Servis</a>
+        <a href="#pricing" data-i18n="nav.pricing">Harga</a>
+        <a href="#free" data-i18n="nav.free">Kelas free</a>
+        <a href="#faq" data-i18n="nav.faq">Soalan</a>
+      </nav>
+
+      <!-- Language toggle: BM / EN -->
+      <button class="lang" type="button" data-lang-toggle aria-label="Switch to English">
+        <span class="lang__thumb" aria-hidden="true"></span>
+        <span class="lang__opt" aria-hidden="true">BM</span>
+        <span class="lang__opt" aria-hidden="true">EN</span>
+      </button>
+
+      <!-- Theme toggle: light / dark (default follows system) -->
+      <button class="theme" type="button" data-theme-toggle aria-label="Tukar ke mod gelap" aria-pressed="false">
+        <svg class="theme__icon theme__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="theme__icon theme__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+      </button>
+
+      <a href="#contact" class="btn btn--pop btn--sm nav__cta" data-i18n="nav.cta">Jom borak</a>
+
+      <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu" data-burger data-i18n-attr="aria-label:nav.menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="mobile-menu" data-drawer aria-hidden="true">
+    <div class="drawer__backdrop" data-drawer-close></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <span class="drawer__handle" aria-hidden="true"></span>
+      <nav class="drawer__links">
+        <a href="#services" data-drawer-close data-i18n="nav.services">Servis</a>
+        <a href="#pricing" data-drawer-close data-i18n="nav.pricing">Harga</a>
+        <a href="#free" data-drawer-close data-i18n="nav.free_m">Kelas free 🐻</a>
+        <a href="#faq" data-drawer-close data-i18n="nav.faq">Soalan</a>
+      </nav>
+      <a href="#contact" class="btn btn--pop btn--block" data-drawer-close data-i18n="nav.cta">Jom borak</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ INTRO + WFC free class (bear + YouTube) + service bar (first screen) ============ -->
+    <section class="hero free" id="wfc">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <header class="intro" data-reveal>
+          <img class="intro__photo" src="img/me/wafiq.webp" alt="Wafiq main drum" width="400" height="400" data-i18n-attr="alt:intro.photo" />
+          <h1 data-i18n-html="intro.title">Hai, saya <span class="pop">Wafiq.</span></h1>
+          <p class="section__lead" data-i18n="intro.lead">Saya buat website, ajar deploy ke production, jimat token dengan AI, dan edit video guna Claude.</p>
+        </header>
+
+        <!-- Big announcement before the free YouTube class -->
+        <div class="announce" data-reveal>
+          <p class="announce__pre" data-i18n="ann.pre">Sebelum apa-apa, aku nak share dekat korang…</p>
+          <h2 class="announce__title" data-i18n-html="ann.title">Aku ada provide <span class="announce__mark">kelas FREE</span> dekat <span class="announce__yt"><span class="yt-mark" aria-hidden="true"></span>YouTube.</span></h2>
+          <a href="#free" class="announce__cue"><span data-i18n="ann.cue">Tengok kat bawah</span> <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="free__card" id="free" data-reveal>
+          <!-- Bear mascot peeking over the card -->
+          <button class="bear" type="button" aria-label="Tegur beruang" data-bear data-i18n-attr="aria-label:free.bear">
+            <span class="bear__head">
+            <svg viewBox="0 0 240 200" aria-hidden="true">
+              <!-- ears -->
+              <g class="bear__ear bear__ear--l"><circle cx="62" cy="58" r="28" class="b-fur"/><circle cx="62" cy="58" r="15" class="b-inner"/></g>
+              <g class="bear__ear bear__ear--r"><circle cx="178" cy="58" r="28" class="b-fur"/><circle cx="178" cy="58" r="15" class="b-inner"/></g>
+              <!-- head -->
+              <ellipse cx="120" cy="118" rx="82" ry="74" class="b-fur"/>
+              <!-- beanie -->
+              <path d="M52 92 C 60 38, 180 38, 188 92 Z" class="b-hat"/>
+              <rect x="46" y="84" width="148" height="18" rx="9" class="b-hat-band"/>
+              <circle cx="120" cy="34" r="11" class="b-pom"/>
+              <!-- cheeks -->
+              <ellipse cx="72" cy="140" rx="13" ry="8" class="b-cheek"/>
+              <ellipse cx="168" cy="140" rx="13" ry="8" class="b-cheek"/>
+              <!-- eyes (outer group moves with pointer, inner blinks) -->
+              <g data-bear-eyes>
+                <g class="bear__blink">
+                  <circle cx="92" cy="122" r="8" class="b-eye"/>
+                  <circle cx="148" cy="122" r="8" class="b-eye"/>
+                  <circle cx="95" cy="119" r="2.6" class="b-shine"/>
+                  <circle cx="151" cy="119" r="2.6" class="b-shine"/>
+                </g>
+              </g>
+              <!-- muzzle -->
+              <ellipse cx="120" cy="152" rx="30" ry="22" class="b-muzzle"/>
+              <path d="M110 143 q10 -8 20 0 q-10 12 -20 0z" class="b-nose"/>
+              <path d="M120 152 v6 M120 158 q-8 7 -14 1 M120 158 q8 7 14 1" class="b-mouth"/>
+            </svg>
+            </span>
+            <!-- paws gripping the card edge -->
+            <span class="bear__paw bear__paw--l"></span>
+            <span class="bear__paw bear__paw--r" data-bear-wave></span>
+          </button>
+
+          <div class="hero__top">
+            <div class="free__copy">
+              <p class="kicker" data-i18n="wfc.kicker">01 — Wafiq's Free Class (WFC)</p>
+              <h2 data-i18n-html="wfc.title">Kelas <span class="pop">percuma</span>, dari development ke production.</h2>
+              <p class="free__lead" data-i18n="wfc.lead">Takde yuran. Follow supaya tak terlepas kelas baru.</p>
+              <div class="free__actions">
+                <a href="https://www.youtube.com/playlist?list=PLRjnINPvRP7c" target="_blank" rel="noopener" class="btn btn--pop"><span data-i18n="wfc.cta">Tengok semua di YouTube</span> <span class="arrow" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+
+          <div class="vid vid--lead">
+            <a href="https://www.youtube.com/watch?v=8vzNnkB_p28&amp;list=PLRjnINPvRP7c" target="_blank" rel="noopener">
+              <span class="vid__thumb">
+                <img src="img/wfc/1-intro.webp" alt="" width="1120" height="630" decoding="async" />
+                <span class="vid__time"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>3:14</span>
+              </span>
+              <h3 lang="ms">Aku akan tolong korang student IT Malaysia ku...</h3>
+            </a>
+          </div>
+          </div>
+
+        <!-- New video: copy one <li>, change the link, image (img/wfc/), duration and title -->
+        <ol class="vids">
+          <li class="vid">
+            <a href="https://www.youtube.com/watch?v=-zoLsEAl0DU&amp;list=PLRjnINPvRP7c" target="_blank" rel="noopener">
+              <span class="vid__thumb">
+                <img src="img/wfc/2-frontend.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+                <span class="vid__time"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>3:28</span>
+              </span>
+              <h3 lang="ms">Front End dalam bahasa yang mudah...</h3>
+            </a>
+          </li>
+          <li class="vid">
+            <a href="https://www.youtube.com/watch?v=qV6yeAWEzWA&amp;list=PLRjnINPvRP7c" target="_blank" rel="noopener">
+              <span class="vid__thumb">
+                <img src="img/wfc/3-backend.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+                <span class="vid__time"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>3:41</span>
+              </span>
+              <h3 lang="ms">Backend dan Docker tanpa pening kepala...</h3>
+            </a>
+          </li>
+          <li class="vid">
+            <a href="https://www.youtube.com/watch?v=YcxXf6rq5Jo&amp;list=PLRjnINPvRP7c" target="_blank" rel="noopener">
+              <span class="vid__thumb">
+                <img src="img/wfc/4-database.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+                <span class="vid__time"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>3:57</span>
+              </span>
+              <h3 lang="ms">Apa tu database? Wahh senang je rupanya!</h3>
+            </a>
+          </li>
+          <li class="vid">
+            <a href="https://www.youtube.com/watch?v=HuoigvY2ca8&amp;list=PLRjnINPvRP7c" target="_blank" rel="noopener">
+              <span class="vid__thumb">
+                <img src="img/wfc/5-deploy.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+                <span class="vid__time"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>3:36</span>
+              </span>
+              <h3 lang="ms">Jangan deploy front end dulu!</h3>
+            </a>
+          </li>
+        </ol>
+        </div>
+
+        <!-- Social media: its own block, separate from the YouTube class card -->
+        <div class="announce announce--follow" data-reveal>
+          <p class="announce__pre" data-i18n="follow.pre">Owh lagi satu!</p>
+          <h2 class="announce__title" data-i18n-html="follow.big">Jangan lupa <span class="announce__mark">FOLLOW</span> tau!</h2>
+        </div>
+        <div class="follow" data-reveal>
+          <h3 class="follow__lead" data-i18n="follow.lead">My social media</h3>
+          <!-- From Uiverse.io by aadium - https://uiverse.io/aadium/foolish-vampirebat-5
+               MIT License, Copyright (c) aadium (Aadi Umrani) -->
+                    <ul class="follow__list" aria-label="Follow untuk update kelas" data-i18n-attr="aria-label:free.follow">
+            <li><a class="sunset sunset--tiktok" href="https://www.tiktok.com/@wafiq.npm" target="_blank" rel="noopener" data-social>
+              <span class="sunset__content">
+                <span class="sunset__details">
+                  <span class="sunset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg></span>
+                  <span class="sunset__title">TikTok</span>
+                  <span class="sunset__body">@wafiq.npm</span>
+                </span>
+                <span class="sunset__mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg></span>
+              </span>
+            </a></li>
+            <li><a class="sunset sunset--instagram" href="https://www.instagram.com/wafiq.npm" target="_blank" rel="noopener" data-social>
+              <span class="sunset__content">
+                <span class="sunset__details">
+                  <span class="sunset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></span>
+                  <span class="sunset__title">Instagram</span>
+                  <span class="sunset__body">@wafiq.npm</span>
+                </span>
+                <span class="sunset__mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></span>
+              </span>
+            </a></li>
+            <li><a class="sunset sunset--youtube" href="https://www.youtube.com/@wafiqnpm" target="_blank" rel="noopener" data-social>
+              <span class="sunset__content">
+                <span class="sunset__details">
+                  <span class="sunset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.5v5l4-2.5z" fill="currentColor"/></svg></span>
+                  <span class="sunset__title">YouTube</span>
+                  <span class="sunset__body">@wafiqnpm</span>
+                </span>
+                <span class="sunset__mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.5v5l4-2.5z" fill="currentColor"/></svg></span>
+              </span>
+            </a></li>
+            <li><a class="sunset sunset--threads" href="https://www.threads.com/@wafiq.npm" target="_blank" rel="noopener" data-social>
+              <span class="sunset__content">
+                <span class="sunset__details">
+                  <span class="sunset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 11.2c-.6-2.6-2.4-3.7-4.5-3.7-2.6 0-4.2 1.8-4.2 4.5s1.6 4.5 4.2 4.5c2 0 3.6-1 3.6-2.8 0-2.6-4.6-2.8-5.6-1.2"/><path d="M12 21c-5 0-8.5-3.4-8.5-9S7 3 12 3c3.8 0 6.6 2 7.8 5.2"/></svg></span>
+                  <span class="sunset__title">Threads</span>
+                  <span class="sunset__body">@wafiq.npm</span>
+                </span>
+                <span class="sunset__mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 11.2c-.6-2.6-2.4-3.7-4.5-3.7-2.6 0-4.2 1.8-4.2 4.5s1.6 4.5 4.2 4.5c2 0 3.6-1 3.6-2.8 0-2.6-4.6-2.8-5.6-1.2"/><path d="M12 21c-5 0-8.5-3.4-8.5-9S7 3 12 3c3.8 0 6.6 2 7.8 5.2"/></svg></span>
+              </span>
+            </a></li>
+            <li><a class="sunset sunset--facebook" href="https://www.facebook.com/share/1C99WhMwiR/" target="_blank" rel="noopener" data-social>
+              <span class="sunset__content">
+                <span class="sunset__details">
+                  <span class="sunset__icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H9v3h2.5V21"/></svg></span>
+                  <span class="sunset__title">Facebook</span>
+                  <span class="sunset__body">@wafiq.npm</span>
+                </span>
+                <span class="sunset__mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H9v3h2.5V21"/></svg></span>
+              </span>
+            </a></li>
+          </ul>
+        </div>
+
+        <!-- Small service bar: each link scrolls to its full section below -->
+        <nav class="strip" aria-label="Servis" data-i18n-attr="aria-label:nav.services">
+          <a href="#problem">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3c3 2 5 5.5 5 9.5L14.5 15h-5L7 12.5C7 8.5 9 5 12 3z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M9.5 15 8 20l4-2 4 2-1.5-5"/></svg>
+            <span data-i18n="strip.deploy">Dev to Production</span> <span class="strip__star" aria-hidden="true">★</span>
+            <span class="strip__arrow" aria-hidden="true">↓</span>
+          </a>
+          <a href="#problem-token">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg>
+            <span data-i18n="strip.token">Jimat Token</span>
+            <span class="strip__arrow" aria-hidden="true">↓</span>
+          </a>
+          <a href="#problem-video">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+            <span data-i18n="strip.video">Edit Video guna Claude</span>
+            <span class="strip__arrow" aria-hidden="true">↓</span>
+          </a>
+          <a href="#problem-web">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8h18M7 21h10"/></svg>
+            <span data-i18n="strip.web">Buat Website</span>
+            <span class="strip__arrow" aria-hidden="true">↓</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-i18n="mq.web">Website</span><i>✦</i><span data-i18n="mq.free">Kelas free 🐻</span><i>✦</i><span>Claude × Video Editing</span><i>✦</i><span>Dev to Production</span><i>✦</i>
+        <span data-i18n="mq.landing">Landing page</span><i>✦</i><span data-i18n="mq.deploy">Deploy tanpa risau</span><i>✦</i><span data-i18n="mq.token">Jimat token</span><i>✦</i><span data-i18n="mq.beginner">Mesra beginner</span><i>✦</i>
+        <span data-i18n="mq.web">Website</span><i>✦</i><span data-i18n="mq.free">Kelas free 🐻</span><i>✦</i><span>Claude × Video Editing</span><i>✦</i><span>Dev to Production</span><i>✦</i>
+        <span data-i18n="mq.landing">Landing page</span><i>✦</i><span data-i18n="mq.deploy">Deploy tanpa risau</span><i>✦</i><span data-i18n="mq.token">Jimat token</span><i>✦</i><span data-i18n="mq.beginner">Mesra beginner</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ WHY: problem (always dark) ============ -->
+    <!-- ============ PROMO: student price for Dev to Production, auto-hides on 1 Jan 2027 (data-expires) ============ -->
+    <section class="section deal" id="promo" aria-labelledby="promo-big" data-expires="2027-01-01T00:00:00+08:00">
+      <div class="container">
+        <div class="announce announce--promo" data-reveal>
+          <p class="announce__pre" data-i18n="promo.pre">Special sebelum 2027!</p>
+          <h2 class="announce__title" id="promo-big" data-i18n-html="promo.big">Kelas Dev to Prod cuma <span class="announce__mark">RM70</span>.</h2>
+          <p class="deal__sub" data-i18n="promo.sub">Khas untuk student · sampai 31 Disember 2026</p>
+        </div>
+
+        <div class="deal__card card" data-reveal>
+          <div class="deal__price">
+            <span class="deal__was">RM 120</span>
+            <span class="deal__now">RM 70</span>
+            <span class="deal__tag" data-i18n="promo.tag">🎓 Student</span>
+          </div>
+          <ul class="ticks deal__ticks">
+            <li data-i18n="pdev.desc">1 sesi · 4 jam · deploy live dalam VPS.</li>
+            <li data-i18n="dev.g1">Projek GitHub ready deploy</li>
+            <li data-i18n="dev.g4">Recording sesi</li>
+          </ul>
+          <div class="deal__act">
+            <a href="#contact" class="btn btn--pop" data-service="promo"><span data-i18n="promo.cta">Ambil promo student</span> <span class="arrow" aria-hidden="true">→</span></a>
+            <p class="deal__slots" data-i18n="promo.slots">⏳ Slot terhad setiap minggu</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem theme-dark" id="problem" aria-labelledby="problem-title">
+      <div class="container problem__grid">
+        <div class="problem__copy" data-reveal>
+          <p class="kicker" data-i18n="why.kicker">Kenapa kelas ni wujud</p>
+          <h2 id="problem-title" data-i18n-html="why1.title">Projek jalan kat laptop. <span class="pop">Lepas tu?</span></h2>
+          <p class="section__lead" data-i18n="why1.lead">Pandai coding, boleh bina system. Tapi nak live-kan — tak reti.</p>
+          <ul class="problem__list">
+            <li><span class="problem__icon" aria-hidden="true"><i class="icon icon--grad"></i></span><div><strong data-i18n="why1.p1">Tak dapat pendedahan masa belajar</strong><span data-i18n="why1.p1d">Ilmu deploy penting dalam industri, tapi jarang diajar.</span></div></li>
+          </ul>
+        </div>
+        <div class="problem__visual" data-reveal>
+          <div class="term" data-term aria-hidden="true"><div class="term__bar"><i></i><i></i><i></i><span>~/projek-fyp</span></div><ol class="term__body"><li style="--i:0"><b>$</b> npm run dev</li><li style="--i:1" class="ok">✓ Ready on localhost:3000 <em data-i18n="why1.term">← jalan kat laptop je 😅</em></li><li style="--i:2"><b>$</b> git push origin main</li><li style="--i:3" class="err">✗ rejected (non-fast-forward)</li><li style="--i:4"><b>$</b> docker compose up</li><li style="--i:5" class="err">✗ command not found: docker</li><li style="--i:6"><b>$</b> curl https://projek-fyp.com</li><li style="--i:7" class="err">✗ 502 Bad Gateway</li></ol></div>
+          <a href="#svc-deploy" class="problem__next"><span data-i18n="why1.next">Sebab tu saya buat Kelas Dev to Production</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 — DEV → PRODUCTION (signature) ============ -->
+    <section class="section svc" id="services" aria-labelledby="svc-deploy-title">
+      <div class="container">
+        <canvas class="scene" data-scene aria-hidden="true"></canvas>
+        <header class="section__head" data-reveal><p class="kicker"><span data-i18n="dev.k">02 — Dev to Production</span> <span class="kicker__star" aria-hidden="true">★</span></p></header>
+        <article id="svc-deploy" class="card offer offer--sig glowcard" data-reveal>
+          <!-- From Uiverse.io by dylanharriscameron - https://uiverse.io/dylanharriscameron/stupid-mole-90
+               MIT License, Copyright (c) dylanharriscameron (Dylan) -->
+          <div class="glowcard__bg" aria-hidden="true"></div><div class="glowcard__blob" aria-hidden="true"></div>
+          <!-- Docker-style whale overlay (decorative, drawn for this card) -->
+          <svg class="offer-mark offer-mark--docker" viewBox="0 0 100 72" aria-hidden="true"><g><rect x="14" y="30" width="9.5" height="8.5" rx="1"/><rect x="25" y="30" width="9.5" height="8.5" rx="1"/><rect x="36" y="30" width="9.5" height="8.5" rx="1"/><rect x="47" y="30" width="9.5" height="8.5" rx="1"/><rect x="58" y="30" width="9.5" height="8.5" rx="1"/><rect x="25" y="20" width="9.5" height="8.5" rx="1"/><rect x="36" y="20" width="9.5" height="8.5" rx="1"/><rect x="47" y="20" width="9.5" height="8.5" rx="1"/><rect x="47" y="10" width="9.5" height="8.5" rx="1"/></g><path d="M3 41h80.5c1.6-4.6 5.6-7.8 10.6-7.6 1 .1 1.6 1 1.2 1.9-.9 2.6-3.3 4.8-6.3 5.6C84.5 58 68 70 44 70 22 70 7.5 59 3 41z"/><circle cx="24" cy="51" r="2.2" class="offer-mark__eye"/></svg>
+          <div class="offer__intro">
+            <p class="offer__badges"><span class="sig__badge"><span aria-hidden="true">★</span> <span data-i18n="dev.badge">Kelas signature</span></span><span class="sig__for" data-i18n="dev.for">Khas untuk student &amp; beginner</span></p>
+            <h3 class="offer__title" data-i18n="dev.title" id="svc-deploy-title">Kelas Dev to Production</h3>
+            <p class="offer__lead" data-i18n="dev.lead">1-on-1 sampai korang boleh deploy sendiri dalam VPS.</p>
+            <p class="offer__goal" data-i18n="dev.goal">Matlamat: 1 sesi · 4 jam · deploy live dalam VPS</p>
+            <div class="offer__actions"><a href="#contact" class="btn btn--pop" data-service="deploy"><span data-i18n="dev.cta">Tempah slot 1-on-1</span> <span class="arrow" aria-hidden="true">→</span></a>
+              <a href="#wfc" class="btn btn--ghost" data-i18n="dev.cta2">Tengok kelas free dulu</a></div>
+          </div>
+          <div class="offer__lists">
+            <div class="offer__group"><p class="offer__label " data-i18n="dev.teach">Apa yang diajar</p><ul class="dots"><li><strong data-i18n="dev.t1">Nginx</strong> <span data-i18n="dev.t1d">Web server &amp; reverse proxy</span></li><li><strong data-i18n="dev.t2">Docker</strong> <span data-i18n="dev.t2d">Bungkus &amp; jalankan app</span></li><li><strong data-i18n="dev.t3">Git command</strong> <span data-i18n="dev.t3d">Untuk deploy</span></li><li><strong data-i18n="dev.t4">API basic</strong> <span data-i18n="dev.t4d">Frontend ↔ backend</span></li></ul></div><div class="offer__group"><p class="offer__label offer__label--teal" data-i18n="dev.give">Apa yang saya sediakan</p><ul class="dots"><li><strong data-i18n="dev.g1">Projek GitHub ready deploy</strong> <span data-i18n="dev.g1d">Clone, faham, terus deploy.</span></li><li><strong data-i18n="dev.g2">VPS untuk hands-on</strong> <span data-i18n="dev.g2d">Server sebenar — rosak pun takpe.</span></li><li><strong data-i18n="dev.g3">Notes lengkap</strong> <span data-i18n="dev.g3d">Steps & command yang selalu guna.</span></li><li><strong data-i18n="dev.g4">Recording sesi</strong> <span data-i18n="dev.g4d">Tengok semula bila-bila masa.</span></li></ul></div><p class="offer__extra"><span class="offer__extra-tag" data-i18n="dev.extra">Extra</span> <strong>Firebase + Vercel</strong> <span data-i18n="dev.extrad">Deploy laju tanpa urus server.</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WHY: problem-token (always dark) ============ -->
+    <section class="section problem theme-dark" id="problem-token" aria-labelledby="problem-token-title">
+      <div class="container problem__grid">
+        <div class="problem__copy" data-reveal>
+          <p class="kicker" data-i18n="why.kicker">Kenapa kelas ni wujud</p>
+          <h2 id="problem-token-title" data-i18n-html="why2.title">Lagi banyak token, <span class="pop">lagi bagus software?</span></h2>
+          <p class="section__lead" data-i18n="why2.lead">Tak semestinya. Ada cara jimat yang tetap berkualiti — free tier pun boleh.</p>
+          <ul class="problem__list">
+            <li><span class="problem__icon" aria-hidden="true"><i class="icon icon--alert"></i></span><div><strong data-i18n="why2.p1">Risau token tak cukup? Bukan masalah.</strong><span data-i18n="why2.p1d">Saya jarang kehabisan token — sebab tahu apa nak minta, dan kat mana bug.</span></div></li>
+          </ul>
+        </div>
+        <div class="problem__visual" data-reveal>
+          <div class="term" data-term aria-hidden="true"><div class="term__bar"><i></i><i></i><i></i><span>~/projek-vibe</span></div><ol class="term__body"><li style="--i:0"><b>$</b> ai "buat full app, semua sekali"</li><li style="--i:1" class="err">✗ 180k token · masih ada bug</li><li style="--i:2"><b>$</b> ai "kenapa tak jalan??"</li><li style="--i:3" class="err">✗ Usage limit reached <em data-i18n="why2.term1">← tokenmaxxing</em></li><li style="--i:4" class="cm"># vs.</li><li style="--i:5"><b>$</b> ai "fix validation kat auth.py baris 42"</li><li style="--i:6" class="ok">✓ Fixed · 2k token <em data-i18n="why2.term2">← tokenminimizing 😎</em></li></ol></div>
+          <a href="#svc-token" class="problem__next"><span data-i18n="why2.next">Sebab tu saya buat kelas ni</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 — TOKENMAXXING → TOKENMINIMIZING ============ -->
+    <section class="section svc" id="token" aria-labelledby="svc-token-title">
+      <div class="container">
+        <header class="section__head" data-reveal><p class="kicker"><span data-i18n="tok.k">03 — Kelas Jimat Token</span> <span class="kicker__new" data-i18n="tok.new">Baru</span></p></header>
+        <article id="svc-token" class="card offer glowcard" data-reveal>
+          <!-- From Uiverse.io by dylanharriscameron - https://uiverse.io/dylanharriscameron/stupid-mole-90
+               MIT License, Copyright (c) dylanharriscameron (Dylan) -->
+          <div class="glowcard__bg" aria-hidden="true"></div><div class="glowcard__blob" aria-hidden="true"></div>
+          <!-- Claude spark overlay (decorative) -->
+          <svg class="offer-mark offer-mark--claude" viewBox="0 0 100 100" aria-hidden="true"><path d="M45.5 50.2 L45.3 12.6 L48.4 4.0 L52.1 12.3 L54.5 49.8 Z M46.2 47.5 L65.3 21.0 L71.8 16.5 L70.3 24.2 L53.8 52.5 Z M47.6 46.2 L80.7 26.7 L89.9 25.1 L84.4 32.6 L52.4 53.8 Z M50.2 45.5 L81.1 48.8 L87.9 52.0 L80.8 54.4 L49.8 54.5 Z M52.1 46.0 L84.0 64.3 L89.7 71.1 L80.9 70.2 L47.9 54.0 Z M54.0 48.0 L68.4 79.1 L69.1 87.4 L62.8 82.0 L46.0 52.0 Z M54.5 49.8 L54.8 88.2 L51.6 97.0 L47.8 88.5 L45.5 50.2 Z M53.8 52.5 L35.1 78.3 L28.8 82.7 L30.2 75.1 L46.2 47.5 Z M52.4 53.8 L21.3 71.8 L12.7 73.3 L17.8 66.3 L47.6 46.2 Z M49.8 54.5 L16.4 51.3 L9.1 47.9 L16.7 45.2 L50.2 45.5 Z M47.9 54.0 L15.2 35.4 L9.4 28.4 L18.4 29.3 L52.1 46.0 Z M46.0 52.0 L32.5 22.2 L31.8 14.4 L37.8 19.5 L54.0 48.0 Z"/><circle cx="50" cy="50" r="7"/></svg>
+          <div class="offer__intro">
+            <p class="offer__badges"><span class="sig__for" data-i18n="tok.for">Untuk vibe coder</span></p>
+            <h3 class="offer__title" data-i18n-html="tok.title" id="svc-token-title">Dari <s>tokenmaxxing</s> ke <span class="pop">tokenminimizing.</span></h3>
+            <p class="offer__lead" data-i18n="tok.lead">Bina software tanpa tulis code — tapi faham apa jadi, dan tahu kat mana bug.</p>
+            <p class="offer__goal" data-i18n="tok.goal">Jadi vibe coder yang AI tak boleh replace</p>
+            <div class="offer__actions"><a href="#contact" class="btn btn--pop" data-service="token"><span data-i18n="tok.cta">Masuk kelas</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="offer__lists">
+            <div class="offer__group"><p class="offer__label " data-i18n="tok.teach">Apa yang diajar</p><ul class="dots"><li><strong data-i18n="tok.t1">React + Vite</strong> <span data-i18n="tok.t1d">Frontend</span></li><li><strong data-i18n="tok.t2">Python FastAPI</strong> <span data-i18n="tok.t2d">Backend &amp; API</span></li><li><strong data-i18n="tok.t3">PostgreSQL</strong> <span data-i18n="tok.t3d">Database</span></li></ul></div><div class="offer__group"><p class="offer__label offer__label--teal" data-i18n="tok.give">Apa yang saya sediakan</p><ul class="dots"><li><strong data-i18n="tok.g1">Guide 1-on-1</strong> <span data-i18n="tok.g1d">Saya bimbing ikut pace korang.</span></li><li><strong data-i18n="tok.g2">Recording live session</strong> <span data-i18n="tok.g2d">Tengok semula bila-bila masa.</span></li><li><strong data-i18n="tok.g3">Notes</strong> <span data-i18n="tok.g3d">Rujukan lepas kelas.</span></li></ul></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WHY: problem-video (always dark) ============ -->
+    <section class="section problem theme-dark" id="problem-video" aria-labelledby="problem-video-title">
+      <div class="container problem__grid">
+        <div class="problem__copy" data-reveal>
+          <p class="kicker" data-i18n="why.kicker">Kenapa kelas ni wujud</p>
+          <h2 id="problem-video-title" data-i18n-html="why3.title">Edit video guna Claude… <span class="pop">laptop kena on 24 jam?</span></h2>
+          <p class="section__lead" data-i18n="why3.lead">Laptop tak mampu? Modal bawah RM1,000? Ada fon je?</p>
+          <ul class="problem__list">
+            <li><span class="problem__icon" aria-hidden="true"><i class="icon icon--alert"></i></span><div><strong data-i18n="why3.p1">Ada fon je pun boleh</strong><span data-i18n="why3.p1d">Kerja jalan dalam server — laptop tutup pun takpe.</span></div></li>
+          </ul>
+        </div>
+        <div class="problem__visual" data-reveal>
+          <div class="term" data-term aria-hidden="true"><div class="term__bar"><i></i><i></i><i></i><span>📱 termius</span></div><ol class="term__body"><li style="--i:0"><b>$</b> ssh wafiq@vps</li><li style="--i:1" class="ok">✓ Connected</li><li style="--i:2"><b>$</b> cd edit-video && ls</li><li style="--i:3" class="ok">Project/  Reference/  Result/</li><li style="--i:4"><b>$</b> claude</li><li style="--i:5" class="ok">✓ Rendering dalam server… <em data-i18n="why3.term">← laptop boleh tutup 😴</em></li></ol></div>
+          <a href="#svc-video" class="problem__next"><span data-i18n="why3.next">Sebab tu saya buat kelas ni</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 — CLAUDE CODE VIDEO EDITING (in a server) ============ -->
+    <section class="section svc" id="video" aria-labelledby="svc-video-title">
+      <div class="container">
+        <header class="section__head" data-reveal><p class="kicker"><span data-i18n="vid.k">04 — Edit Video guna Claude Code</span></p></header>
+        <article id="svc-video" class="card offer glowcard" data-reveal>
+          <!-- From Uiverse.io by dylanharriscameron - https://uiverse.io/dylanharriscameron/stupid-mole-90
+               MIT License, Copyright (c) dylanharriscameron (Dylan) -->
+          <div class="glowcard__bg" aria-hidden="true"></div><div class="glowcard__blob" aria-hidden="true"></div>
+          <!-- Claude spark overlay (decorative) -->
+          <svg class="offer-mark offer-mark--claude" viewBox="0 0 100 100" aria-hidden="true"><path d="M45.5 50.2 L45.3 12.6 L48.4 4.0 L52.1 12.3 L54.5 49.8 Z M46.2 47.5 L65.3 21.0 L71.8 16.5 L70.3 24.2 L53.8 52.5 Z M47.6 46.2 L80.7 26.7 L89.9 25.1 L84.4 32.6 L52.4 53.8 Z M50.2 45.5 L81.1 48.8 L87.9 52.0 L80.8 54.4 L49.8 54.5 Z M52.1 46.0 L84.0 64.3 L89.7 71.1 L80.9 70.2 L47.9 54.0 Z M54.0 48.0 L68.4 79.1 L69.1 87.4 L62.8 82.0 L46.0 52.0 Z M54.5 49.8 L54.8 88.2 L51.6 97.0 L47.8 88.5 L45.5 50.2 Z M53.8 52.5 L35.1 78.3 L28.8 82.7 L30.2 75.1 L46.2 47.5 Z M52.4 53.8 L21.3 71.8 L12.7 73.3 L17.8 66.3 L47.6 46.2 Z M49.8 54.5 L16.4 51.3 L9.1 47.9 L16.7 45.2 L50.2 45.5 Z M47.9 54.0 L15.2 35.4 L9.4 28.4 L18.4 29.3 L52.1 46.0 Z M46.0 52.0 L32.5 22.2 L31.8 14.4 L37.8 19.5 L54.0 48.0 Z"/><circle cx="50" cy="50" r="7"/></svg>
+          <div class="offer__intro">
+            <p class="offer__badges"><span class="sig__for" data-i18n="vid.for">Takde laptop power? Takpe</span></p>
+            <h3 class="offer__title" data-i18n="vid.title" id="svc-video-title">Edit video guna Claude — dalam server</h3>
+            <p class="offer__lead" data-i18n="vid.lead">Untuk yang laptop tak mampu run Claude Code 24 jam.</p>
+            <div class="offer__actions"><a href="#contact" class="btn btn--pop" data-service="video"><span data-i18n="vid.cta">Masuk kelas</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="offer__lists">
+            <div class="offer__group"><p class="offer__label " data-i18n="vid.need">Apa yang korang perlukan</p><ul class="dots"><li><strong data-i18n="vid.n1">VPS</strong> <span data-i18n="vid.n1d">Sewa bulanan (Hostinger) — saya guide</span></li><li><strong data-i18n="vid.n2">Termius dalam fon</strong> <span data-i18n="vid.n2d">Versi free pun cukup</span></li><li><strong data-i18n="vid.n3">Claude Code</strong> <span data-i18n="vid.n3d">Pro plan</span></li></ul></div><div class="offer__group"><p class="offer__label offer__label--teal" data-i18n="vid.teach">Apa yang diajar</p><ul class="dots"><li><strong data-i18n="vid.t1">Edit video guna Claude dalam server</strong> <span data-i18n="vid.t1d">Potong, caption & render dalam VPS.</span></li><li><strong data-i18n="vid.t2">Kawal semua dari fon</strong> <span data-i18n="vid.t2d">Guna Termius — tak perlu laptop.</span></li></ul></div><div class="offer__group"><p class="offer__label offer__label--muted" data-i18n="vid.peek">Sneak peek: struktur 3 folder</p><!-- From Uiverse.io by ashif_6672 - https://uiverse.io/ashif_6672/nice-warthog-84
+                 MIT License, Copyright (c) ashif_6672 (Ashif) -->
+            <div class="ftree"><ul><li class="ftree__item"><input type="checkbox" id="ftree-project" class="ftree__toggle" checked /><label for="ftree-project" class="ftree__label"><svg class="ftree__icon ftree__closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg><svg class="ftree__icon ftree__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><path d="M2 10h20"/></svg>Project<small data-i18n="vid.f1">Footage &amp; fail kerja</small></label><div class="ftree__wrap"><ul class="ftree__children"><li class="ftree__item"><div class="ftree__file"><svg class="ftree__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>raw-footage.mp4</div></li><li class="ftree__item"><div class="ftree__file"><svg class="ftree__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>voiceover.wav</div></li><li class="ftree__item"><div class="ftree__file"><svg class="ftree__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>script.md</div></li></ul></div></li><li class="ftree__item"><input type="checkbox" id="ftree-reference" class="ftree__toggle" checked /><label for="ftree-reference" class="ftree__label"><svg class="ftree__icon ftree__closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg><svg class="ftree__icon ftree__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><path d="M2 10h20"/></svg>Reference<small data-i18n="vid.f2">Contoh gaya yang korang nak</small></label><div class="ftree__wrap"><ul class="ftree__children"><li class="ftree__item"><div class="ftree__file"><svg class="ftree__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>gaya-caption.mp4</div></li><li class="ftree__item"><div class="ftree__file"><svg class="ftree__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>intro-contoh.mp4</div></li></ul></div></li><li class="ftree__item"><input type="checkbox" id="ftree-result" class="ftree__toggle" checked /><label for="ftree-result" class="ftree__label"><svg class="ftree__icon ftree__closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg><svg class="ftree__icon ftree__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><path d="M2 10h20"/></svg>Result<small data-i18n="vid.f3">Video siap</small></label><div class="ftree__wrap"><ul class="ftree__children"><li class="ftree__item"><div class="ftree__file is-selected"><svg class="ftree__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>video-final.mp4</div></li></ul></div></li></ul></div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WHY: problem-web (always dark) ============ -->
+    <section class="section problem theme-dark" id="problem-web" aria-labelledby="problem-web-title">
+      <div class="container problem__grid">
+        <div class="problem__copy" data-reveal>
+          <p class="kicker" data-i18n="why4.kicker">Kenapa servis ni wujud</p>
+          <h2 id="problem-web-title" data-i18n-html="why4.title">Bisnes ada, <span class="pop">tapi online takde?</span></h2>
+          <p class="section__lead" data-i18n="why4.lead">Customer cari kat Google dulu. Takde website, mereka jumpa pesaing.</p>
+          <ul class="problem__list">
+            <li><span class="problem__icon" aria-hidden="true"><i class="icon icon--alert"></i></span><div><strong data-i18n="why4.p1">Ingat website mahal & lama siap?</strong><span data-i18n="why4.p1d">Landing page siap cepat, harga mampu milik, terus ke WhatsApp.</span></div></li>
+          </ul>
+        </div>
+        <div class="problem__visual" data-reveal>
+          <div class="term" data-term aria-hidden="true"><div class="term__bar"><i></i><i></i><i></i><span>google.com</span></div><ol class="term__body"><li style="--i:0"><b>?</b> kedai kek ain shah alam</li><li style="--i:1" class="err">✗ Takde website rasmi</li><li style="--i:2" class="err">✗ IG: "DM tak berbalas…"</li><li style="--i:3" class="ok">✓ kekpesaing.com · order online 24 jam</li><li style="--i:4" class="err">✗ Customer pilih pesaing <em data-i18n="why4.term">← jualan pun lari 😅</em></li></ol></div>
+          <a href="#svc-web" class="problem__next"><span data-i18n="why4.next">Sebab tu saya buat servis website</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 — WEBSITE ============ -->
+    <section class="section svc" id="website" aria-labelledby="svc-web-h2">
+      <div class="container">
+        <header class="section__head" data-reveal><p class="kicker"><span data-i18n="web.k">05 — Servis Buat Website</span></p></header>
+        <div class="showcase" data-reveal>
+        <h2 class="showcase__title" id="svc-web-h2"><span data-i18n="web.h1">Saya bina website &amp; app.</span> <span class="showcase__accent" data-i18n="web.h2">Dari idea sampai live.</span></h2>
+        <p class="showcase__sub" data-i18n="web.sub">Contoh: app 3D cari kerja luar negara, dengan AI semak resume.</p>
+        <div class="showcase__stage">
+          <div class="showcase__track" data-carousel aria-roledescription="carousel" aria-label="Demo projek" data-i18n-attr="aria-label:web.car">
+          <figure class="shot is-left" aria-roledescription="slide">
+            <div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span data-i18n="web.s1">Bilik 3D interaktif</span></div>
+            <img src="img/demo/jobs-room.webp" width="1200" height="679" loading="lazy" decoding="async" alt="Bilik 3D dengan watak keluarga dan glob" data-i18n-attr="alt:web.alt1" />
+          </figure>
+          <figure class="shot is-center" aria-roledescription="slide">
+            <div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span data-i18n="web.s2">Peta kerja + skor match</span></div>
+            <img src="img/demo/jobs-map.webp" width="1200" height="679" loading="lazy" decoding="async" alt="Peta dunia dengan senarai kerja dan skor match" data-i18n-attr="alt:web.alt2" />
+          </figure>
+          <figure class="shot is-right" aria-roledescription="slide">
+            <div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span data-i18n="web.s3">AI semak resume</span></div>
+            <img src="img/demo/jobs-ai.webp" width="1200" height="679" loading="lazy" decoding="async" alt="AI summary yang semak resume untuk satu kerja" data-i18n-attr="alt:web.alt3" />
+          </figure>
+          </div>
+          <div class="showcase__nav">
+            <button class="showcase__arrow" type="button" data-carousel-prev aria-label="Gambar sebelum" data-i18n-attr="aria-label:web.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="showcase__dots">
+              <button type="button" data-carousel-dot="0" aria-label="Bilik 3D interaktif" data-i18n-attr="aria-label:web.s1"></button>
+              <button type="button" data-carousel-dot="1" aria-label="Peta kerja + skor match" data-i18n-attr="aria-label:web.s2" aria-current="true"></button>
+              <button type="button" data-carousel-dot="2" aria-label="AI semak resume" data-i18n-attr="aria-label:web.s3"></button>
+            </div>
+            <button class="showcase__arrow" type="button" data-carousel-next aria-label="Gambar seterusnya" data-i18n-attr="aria-label:web.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <p class="note note--1"><b>1</b> <span data-i18n="web.n1">Animasi bila scroll</span></p>
+          <div class="note note--2">
+            <p class="note__tag"><b>2</b> <span data-i18n="web.n2">Terus ke WhatsApp</span></p>
+            <p class="note__q" data-i18n="web.n2q">Pelanggan tekan butang:</p>
+            <p class="note__bubble" data-i18n="wa.msg.web">Hai Wafiq! Saya berminat dengan promo landing page. Boleh share harga dan apa yang termasuk?</p>
+            <p class="note__a" data-i18n="web.n2a">Mesej dah siap. Korang balas je.</p>
+          </div>
+          <div class="note note--3">
+            <p class="note__tag"><b>3</b> <span data-i18n="web.n3">BM / EN + mod gelap</span></p>
+            <p class="note__a" data-i18n="web.n3d">Ikut setting fon pelanggan</p>
+          </div>
+        </div>
+      </div>
+      <article id="svc-web" class="card" data-reveal>
+          <div class="card__main">
+            <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8h18M7 21h10"/></svg></div>
+            <p class="card__tag" data-i18n="web.tag">Siap untuk korang</p>
+            <h3 data-i18n="web.title" id="svc-web-title">Buat Website</h3>
+            <p data-i18n="web.desc">Landing page, website bisnes & portfolio. Laju dan mesra mobile.</p>
+          </div>
+          <div class="card__side">
+            <ul class="wa__list">
+              <li><a class="wa-opt" href="#contact" data-wa-service="web" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8h18M7 21h10"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="web.o1">Landing page</span> <span class="promo" data-i18n="web.promo">Promo</span></strong><small data-i18n="web.o1d">Harga mampu milik</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li>
+              <li><a class="wa-opt" href="#contact" data-wa-service="assignment" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6 11.5V16c0 1.2 2.7 2.5 6 2.5s6-1.3 6-2.5v-4.5M22 9.5v5"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="web.o3">Student Assignment Helper</span> <span class="promo" data-i18n="web.promo">Promo</span></strong><small data-i18n="web.o3d">Untuk student — tanya promo</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li>
+              <li><a class="wa-opt" href="#contact" data-wa-service="webcustom" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="web.o2">Website lain</span></strong><small data-i18n="web.o2d">Harga bincang ikut complexity</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 06 — COMING SOON: Hermes agent (red theme drains to black & white) ============ -->
+    <section class="section mono" id="soon" aria-labelledby="svc-hermes-title" data-mono-particles>
+      <div class="container mono__grid">
+        <div class="mono__copy" data-reveal>
+          <p class="kicker"><span data-i18n="soon.k">06 — Akan datang</span> <span class="mono__tag" data-i18n="soon.tag">Coming soon</span></p>
+          <h2 id="svc-hermes-title" data-i18n-html="soon.title">Setup <mark class="mono__mark">Hermes agent</mark> untuk bisnes korang.</h2>
+          <p class="section__lead" data-i18n="soon.desc">Cari bisnes untuk jadi volunteer — harga sangat rendah.</p>
+          <a href="#contact" class="btn mono__btn" data-service="hermes"><span data-i18n="soon.cta">Saya nak jadi volunteer</span> <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="mono__note" data-i18n="soon.note">Projek open-source Nous Research — saya setup untuk bisnes korang.</p>
+        </div>
+        <figure class="mono__panel" data-reveal>
+          <img src="img/icons/hermes-icon.webp" width="720" height="727" loading="lazy" decoding="async" alt="Ilustrasi watak Hermes Agent" data-i18n-attr="alt:soon.art" />
+          <figcaption class="mono__stamp" aria-hidden="true">SOON</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section--alt" id="pricing">
+      <div class="float3d float3d--c" aria-hidden="true" data-depth="0.2"><div class="prism"><i></i><i></i><i></i><i></i></div></div>
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="kicker" data-i18n="price.kicker">07 — Harga</p>
+          <h2 data-i18n="price.title">Harga permulaan.</h2>
+          <p class="section__lead" data-i18n="price.lead">Harga akhir ikut skop.</p>
+        </header>
+
+        <div class="plans">
+          <article class="plan" data-tilt data-reveal>
+            <h3>Dev to Prod</h3>
+            <p class="plan__price"><small data-i18n="price.from">dari</small> RM 120</p>
+            <p class="plan__desc" data-i18n="pdev.desc">1 sesi · 4 jam · deploy live dalam VPS.</p>
+            <ul class="ticks">
+              <li data-i18n="dev.g1">Projek GitHub ready deploy</li>
+              <li data-i18n="dev.g2">VPS untuk hands-on</li>
+              <li data-i18n="dev.g4">Recording sesi</li>
+            </ul>
+            <a href="#contact" class="plan__extra" data-service="promo" data-expires="2027-01-01T00:00:00+08:00" data-i18n-html="promo.plan"><span>🎓 Promo student sebelum 2027</span> <em>cuma <b>RM 70</b></em></a>
+            <a href="#contact" class="btn btn--ghost btn--block" data-service="deploy" data-i18n="price.choose">Pilih</a>
+          </article>
+
+          <article class="plan" data-tilt data-reveal>
+            <h3 data-i18n="tok.ptitle">Kelas Jimat Token</h3>
+            <p class="plan__price"><small data-i18n="price.from">dari</small> RM 300</p>
+            <p class="plan__desc" data-i18n="ptok.desc">Bina software dengan AI — tanpa bazir token.</p>
+            <ul class="ticks">
+              <li data-i18n="tok.g1">Guide 1-on-1</li>
+              <li data-i18n="tok.g2">Recording live session</li>
+              <li data-i18n="tok.g3">Notes</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-service="token" data-i18n="price.choose">Pilih</a>
+          </article>
+
+          <article class="plan" data-tilt data-reveal>
+            <h3 data-i18n="plan2.title">Kelas Video Claude</h3>
+            <p class="plan__price"><small data-i18n="price.from">dari</small> RM 600</p>
+            <p class="plan__desc" data-i18n="pvid.desc">Edit video dalam server — ada fon je pun boleh.</p>
+            <ul class="ticks">
+              <li data-i18n="pvid.t1">Setup VPS + Termius</li>
+              <li data-i18n="pvid.t2">Potong, caption &amp; render</li>
+              <li data-i18n="pvid.t3">Kawal semua dari fon</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-service="video" data-i18n="price.choose">Pilih</a>
+          </article>
+
+          <article class="plan" data-tilt data-reveal>
+            <h3>Website</h3>
+            <p class="plan__price"><small data-i18n="price.from">dari</small> RM 1,000</p>
+            <p class="plan__desc" data-i18n="plan1.desc">Satu muka surat, mesra mobile, live ~1 minggu.</p>
+            <ul class="ticks">
+              <li data-i18n="plan1.t1">Sehingga 5 section</li>
+              <li data-i18n="plan1.t2">Butang Contact / WhatsApp</li>
+              <li data-i18n="plan1.t3">Support 1 bulan</li>
+            </ul>
+            <a href="#contact" class="plan__extra" data-service="assignment" data-i18n-html="pweb.student"><span>🎓 Student Assignment Helper</span> <em>dari <b>RM 300</b></em></a>
+            <a href="#contact" class="btn btn--ghost btn--block" data-service="web" data-i18n="price.choose">Pilih</a>
+          </article>
+        </div>
+
+        <!-- Add-on: 3 months of guidance after a class (not for the website service) -->
+        <div class="guide" data-reveal>
+          <h3 class="guide__title" data-i18n="guide.title">Guidance 3 bulan lepas kelas.</h3>
+          <p class="guide__lead" data-i18n="guide.lead">Tak nak stuck sorang-sorang? Tambah guidance pada mana-mana kelas.</p>
+        </div>
+        <div class="plans plans--guide">
+          <article class="plan plan--guide" data-reveal>
+            <h3>Dev to Prod</h3>
+            <p class="plan__price"><small data-i18n="guide.add">tambah</small> RM 149</p>
+            <ul class="ticks">
+              <li data-i18n="guide.c1">Chat WhatsApp bila stuck</li>
+              <li data-i18n="guide.c2">Quick video call setiap 2 minggu</li>
+              <li data-i18n="guide.dev3">Semak deploy projek sendiri</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-service="gdeploy" data-i18n="price.choose">Pilih</a>
+          </article>
+
+          <article class="plan plan--guide" data-reveal>
+            <h3 data-i18n="tok.ptitle">Kelas Jimat Token</h3>
+            <p class="plan__price"><small data-i18n="guide.add">tambah</small> RM 279</p>
+            <ul class="ticks">
+              <li data-i18n="guide.c1">Chat WhatsApp bila stuck</li>
+              <li data-i18n="guide.c2">Quick video call setiap 2 minggu</li>
+              <li data-i18n="guide.tok3">Review code &amp; prompt</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-service="gtoken" data-i18n="price.choose">Pilih</a>
+          </article>
+
+          <article class="plan plan--guide" data-reveal>
+            <h3 data-i18n="plan2.title">Kelas Video Claude</h3>
+            <p class="plan__price"><small data-i18n="guide.add">tambah</small> RM 399</p>
+            <ul class="ticks">
+              <li data-i18n="guide.c1">Chat WhatsApp bila stuck</li>
+              <li data-i18n="guide.c2">Quick video call setiap 2 minggu</li>
+              <li data-i18n="guide.vid3">Bantu troubleshoot server</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-service="gvideo" data-i18n="price.choose">Pilih</a>
+          </article>
+        </div>
+        <p class="guide__note" data-i18n="guide.note">Boleh ambil masa daftar kelas, atau lepas kelas habis. Video call ikut availability — bagitau sehari awal supaya boleh set masa.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head" data-reveal>
+          <p class="kicker" data-i18n="faq.kicker">08 — Soalan lazim</p>
+          <h2 data-i18n="faq.title">Soalan &amp; jawapan.</h2>
+        </header>
+
+        <div class="faq" data-reveal>
+          <details>
+            <summary data-i18n="faq.q1">Saya beginner habis. Boleh join kelas ke?</summary>
+            <div class="faq__body"><p data-i18n="faq.a1">Boleh — semua kelas memang untuk beginner.</p></div>
+          </details>
+          <details>
+            <summary data-i18n="faq.q2">Kelas online atau bersemuka?</summary>
+            <div class="faq__body"><p data-i18n="faq.a2">Kebanyakannya online (Meet/Zoom). Kelas bersemuka boleh, tapi ada caj tambahan.</p></div>
+          </details>
+          <details>
+            <summary data-i18n="faq.q3">Perlu Claude berbayar ke?</summary>
+            <div class="faq__body"><p data-i18n="faq.a3">Kelas Video perlu Claude Pro. Kelas Jimat Token boleh guna AI free tier.</p></div>
+          </details>
+          <details>
+            <summary data-i18n="faq.q4">Apa yang saya dapat dengan guidance 3 bulan?</summary>
+            <div class="faq__body"><p data-i18n="faq.a4">Chat WhatsApp bila stuck, dan quick video call setiap 2 minggu — selama 3 bulan lepas kelas.</p></div>
+          </details>
+          <details>
+            <summary data-i18n="faq.q5">Bila boleh buat video call guidance?</summary>
+            <div class="faq__body"><p data-i18n="faq.a5">Ikut availability. Bagitau sehari awal, kita set masa.</p></div>
+          </details>
+          <details>
+            <summary data-i18n="faq.q6">Boleh ke saya update website sendiri lepas siap?</summary>
+            <div class="faq__body"><p data-i18n="faq.a6">Boleh. Saya tunjuk cara edit, dan support bulan pertama.</p></div>
+          </details>
+          <details>
+            <summary data-i18n="faq.q7">Macam mana affiliate dapat upah?</summary>
+            <div class="faq__body"><p data-i18n="faq.a7">Bila customer yang korang rujuk bayar, upah masuk akaun korang. Kadar ikut servis.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AFFILIATE: big "LAST!" heading + refer-a-customer programme ============ -->
+    <section class="section affiliate" id="affiliate" aria-labelledby="aff-big">
+      <div class="container">
+        <div class="announce announce--aff" data-reveal>
+          <p class="announce__pre" data-i18n="aff.pre">Last!</p>
+          <h2 class="announce__title" id="aff-big" data-i18n-html="aff.big">Khas untuk <span class="announce__mark">SIDE INCOME</span>. Jom buat sama-sama!</h2>
+        </div>
+
+        <div class="aff card" data-reveal>
+          <div class="aff__intro">
+            <p class="kicker" data-i18n="aff.k">09 — Affiliate</p>
+            <h3 class="aff__title" data-i18n="aff.title">Bawa customer, dapat upah.</h3>
+            <p class="aff__lead" data-i18n="aff.lead">Kenal orang yang nak website atau nak masuk kelas? Rujuk pada saya. Bila dia jadi customer, korang dapat upah.</p>
+            <a href="#contact" class="btn btn--pop" data-wa-service="affiliate" target="_blank" rel="noopener"><span data-i18n="aff.cta">Nak jadi affiliate</span> <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <ol class="aff__steps">
+            <li><span class="aff__num" aria-hidden="true">1</span><strong data-i18n="aff.s1">Daftar</strong><span data-i18n="aff.s1d">WhatsApp saya — dapat kod rujukan sendiri.</span></li>
+            <li><span class="aff__num" aria-hidden="true">2</span><strong data-i18n="aff.s2">Kongsi</strong><span data-i18n="aff.s2d">Share dengan kawan, family atau group.</span></li>
+            <li><span class="aff__num" aria-hidden="true">3</span><strong data-i18n="aff.s3">Dapat upah</strong><span data-i18n="aff.s3d">Customer bayar, upah terus masuk akaun korang.</span></li>
+          </ol>
+          <p class="aff__note" data-i18n="aff.note">Upah ikut servis. Tanya saya untuk kadar terkini.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT: pick a service → WhatsApp opens with a ready message ============ -->
+    <!-- WhatsApp number lives in ONE place: data-wa below, base64 of the number (country code, no + or dashes). It is never printed on the page. -->
+    <section class="section contact" id="contact" data-wa="NjAxMDgwMzA0NjU=">
+      <!-- From Uiverse.io by mobinkakei - https://uiverse.io/mobinkakei/loud-parrot-63
+           MIT License, Copyright (c) mobinkakei (Mobeen) -->
+      <div class="cubes" aria-hidden="true"></div>
+      <canvas class="contact__canvas" data-scene-contact aria-hidden="true"></canvas>
+      <div class="container contact__grid">
+        <div class="contact__copy" data-reveal>
+          <p class="kicker" data-i18n="contact.kicker">10 — Hubungi</p>
+          <h2 data-i18n-html="contact.title">Jom, kita bina <mark class="mono__mark">sesuatu.</mark></h2>
+          <p class="section__lead" data-i18n="contact.lead">Pilih satu — WhatsApp terbuka dengan mesej siap. Saya balas dalam sehari.</p>
+          <ul class="contact__alt">
+            <li><a href="mailto:wafiqmisman06@gmail.com">wafiqmisman06@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <div class="wa" data-reveal>
+          <p class="wa__label"><i class="icon icon--wa" aria-hidden="true"></i> <span data-i18n="wa.label">Pilih satu, terus ke WhatsApp</span></p>
+          <ul class="wa__list"><li><a class="wa-opt wa-opt--sig" href="#contact" data-wa-service="deploy" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5.5 5 9.5L14.5 15h-5L7 12.5C7 8.5 9 5 12 3z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M9.5 15 8 20l4-2 4 2-1.5-5"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.deploy">Kelas Dev to Production</span> <span class="kicker__star" aria-hidden="true">★</span></strong><small data-i18n="wa.deploy_d">1-on-1 · 4 jam · deploy dalam VPS</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="token" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.token">Kelas Jimat Token</span></strong><small data-i18n="wa.token_d">Tokenmaxxing → tokenminimizing</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="video" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.video">Edit video guna Claude Code</span></strong><small data-i18n="wa.video_d">Dalam server — ada fon je pun boleh</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="web" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8h18M7 21h10"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.web">Buat Website</span></strong><small data-i18n="wa.web_d">Promo landing page · lain ikut complexity</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="assignment" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6 11.5V16c0 1.2 2.7 2.5 6 2.5s6-1.3 6-2.5v-4.5M22 9.5v5"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.assignment">Student Assignment Helper</span></strong><small data-i18n="wa.assignment_d">Promo untuk student</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="hermes" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M9 13.5h.01M15 13.5h.01M9.5 17h5"/><circle cx="12" cy="3.5" r="1"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.hermes">Volunteer Hermes agent</span></strong><small data-i18n="wa.hermes_d">Untuk bisnes · harga sangat rendah</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="free" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><i class="icon icon--youtube"></i></span><span class="wa-opt__text"><strong><span data-i18n="wa.free">Tanya pasal kelas free</span></strong><small data-i18n="wa.free_d">WFC kat YouTube</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="affiliate" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="16" r="3"/><path d="M10.5 10.5l3 3M15 6h3v3M18 6l-4 4"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.affiliate">Jadi affiliate</span></strong><small data-i18n="wa.affiliate_d">Bawa customer, dapat upah</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li><li><a class="wa-opt" href="#contact" data-wa-service="other" target="_blank" rel="noopener"><span class="wa-opt__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></span><span class="wa-opt__text"><strong><span data-i18n="wa.other">Soalan lain</span></strong><small data-i18n="wa.other_d">Belum pasti? Tanya je dulu</small></span><span class="wa-opt__go" aria-hidden="true"><i class="icon icon--wa"></i></span></a></li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span data-year></span> wafiq<span class="pop">.</span> — <span data-i18n="footer.tag">Bina, edit, ship.</span></p>
+      <a href="#top" data-i18n="footer.top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script type="module" src="js/scene.js"></script>
+</body>
+</html>
